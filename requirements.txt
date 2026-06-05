@@ -1,0 +1,13 @@
+flask
+flask-cors
+flask-jwt-extended
+pymongo
+python-dotenv
+bcrypt
+opencv-python
+face-recognition
+numpy
+flask-pymongo
+PyJWT
+Pillow
+

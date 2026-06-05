@@ -1,0 +1,92 @@
+/* ============================= */
+/* RESPONSIVE DASHBOARD STYLES   */
+/* ============================= */
+
+/* Tablets (≤ 1024px) */
+@media (max-width: 1024px) {
+  .sidebar {
+    width: 220px;
+  }
+
+  .sidebar-title {
+    font-size: 20px;
+  }
+
+  .topbar h3 {
+    font-size: 18px;
+  }
+
+  .page-content {
+    padding: 15px;
+  }
+}
+
+/* Small Tablets / Large Mobiles (≤ 768px) */
+@media (max-width: 768px) {
+  .dashboard-container {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px;
+  }
+
+  .sidebar-title {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 10px;
+  }
+
+  .sidebar-link {
+    flex: 1 1 45%;
+    justify-content: center;
+    font-size: 14px;
+  }
+
+  .main-content {
+    width: 100%;
+  }
+
+  .topbar {
+    padding: 0 12px;
+  }
+
+  .topbar-right .date {
+    display: none;
+  }
+}
+
+/* Mobile Phones (≤ 480px) */
+@media (max-width: 480px) {
+  .sidebar {
+    padding: 8px;
+  }
+
+  .sidebar-link {
+    flex: 1 1 100%;
+    font-size: 13px;
+    padding: 8px;
+  }
+
+  .icon {
+    font-size: 16px;
+  }
+
+  .topbar h3 {
+    font-size: 16px;
+  }
+
+  .profile-circle {
+    width: 30px;
+    height: 30px;
+    font-size: 14px;
+  }
+
+  .page-content {
+    padding: 10px;
+  }
+}
